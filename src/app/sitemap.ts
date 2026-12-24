@@ -36,6 +36,7 @@ import { citiesWithPages } from "@/data/cities";
     '/probleme-toiture-identifier-reparer-ecury-coole': '2026-12-15',
     '/meilleur-couvreur-chalons-champagne-avis-saint-memmie': '2026-12-18',
     '/prix-horaire-artisan-travaux-fagnieres': '2026-12-21',
+    '/fuite-toiture-quel-artisan-appeler-marne-sarry': '2026-12-24',
 }` :
  * les lister ici demandait a Google d'explorer des pages qu'on lui interdit
  * ensuite d'indexer, ce que la Search Console remontait en « Exclue par la
